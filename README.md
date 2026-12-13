@@ -1,28 +1,3 @@
-# DESFire_AC Full
-
-Private Library with full code for the DESFire_AC Library
-
-## Versions
-
-### Version 1.0.0
-
-- Full working
-
-### Version 1.0.1
-
-- Einige Befehle haben die interne CMAC-Fortschreibung nicht durchgeführt, daher gab es bei hintereinander liegenden Befehlen Probleme.
-- Bereinigung: Proximity Feature wurde komplett entfernt
-
-## Description:
-
-Arduino C++ library for ESP32 and ESP32-S3 to control MIFARE DESFire EV1/EV2/EV3 cards via PN532 (SPI), supporting EV1 AES and EV2 Secure Messaging, all file types, originality checks, NDEF, and SDM.
-
-## Tags
-
-arduino esp32 esp32-s3 nfc rfid mifare-desfire desfire-ev1 desfire-ev2 desfire-ev3 pn532 aes-cmac secure-messaging ndef smartcard
-
-## README.md
-
 # DESFire_AC
 
 An Arduino library for **ESP32** and **ESP32-S3** to work with **MIFARE DESFire EV1, EV2, and EV3** smartcards using an **Adafruit PN532** NFC reader over SPI.
