@@ -1,3 +1,24 @@
+• pn532
+• adafruit-pn532
+NFC & Kartentyp:
+• nfc
+• rfid
+• mifare
+• desfire
+• mifare-desfire
+• desfire-ev3
+• desfire-ev2
+Sicherheit & Kryptografie:
+• aes
+• aes-128
+• cmac
+• authentication
+• cryptography
+Projektart:
+• tutorial
+• embedded
+
+
 # DESFire_AC
 
 An Arduino library for **ESP32** and **ESP32-S3** to work with **MIFARE DESFire EV1, EV2, and EV3** smartcards using an **Adafruit PN532** NFC reader over SPI.
