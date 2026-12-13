@@ -1,5 +1,4 @@
-• pn532
-• adafruit-pn532
+• pn532 adafruit-pn532
 NFC & Kartentyp:
 • nfc
 • rfid
